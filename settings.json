@@ -1,4 +1,5 @@
 {
+  "suggest_extensions": false,
   "disable_ai": true,
   "vim_mode": true,
   "which_key": {
@@ -42,6 +43,7 @@
   },
   "terminal": {
     "font_size": 14.0,
+    "shell": {"program": "/Users/nivanov/.nix-profile/bin/fish"}
   },
   "base_keymap": "Zed",
   "cursor_shape": "bar",
@@ -59,7 +61,7 @@
   "theme": {
     "mode": "system",
     "light": "Gruvbox Light",
-    "dark": "Gruvbox Dark",
+    "dark": "Catppuccin Macchiato",
   },
   "debugger": {
     "dock": "bottom",
