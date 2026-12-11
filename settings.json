@@ -1,60 +1,5 @@
 {
-  "ssh_connections": [
-    {
-      "host": "EC2",
-      "args": [],
-      "projects": [
-        {
-          "paths": [
-            "/home/nikita/repos/st-data-platform/./"
-          ]
-        }
-      ]
-    }
-  ],
-  "wsl_connections": [
-    {
-      "distro_name": "Ubuntu",
-      "user": null,
-      "projects": [
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/.worktrees/st-data-platform/feature-aggregate-projections"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/.worktrees/st-data-platform/feature-emsys-data"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/.worktrees/strategy-builder/feature-better-feature-id-display/./"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/.worktrees/strategy-builder/feature-compare-features/./"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/st-data-platform/./"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/strategy-builder"
-          ]
-        },
-        {
-          "paths": [
-            "/home/nikitaivanov/projects/strategy-builder-api/./"
-          ]
-        }
-      ]
-    }
-  ],
+  "suggest_extensions": false,
   "disable_ai": true,
   "vim_mode": true,
   "which_key": {
@@ -98,6 +43,7 @@
   },
   "terminal": {
     "font_size": 14.0,
+    "shell": {"program": "/Users/nivanov/.nix-profile/bin/fish"}
   },
   "base_keymap": "Zed",
   "cursor_shape": "bar",
