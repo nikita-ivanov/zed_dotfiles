@@ -1,11 +1,67 @@
 {
+  "ssh_connections": [
+    {
+      "host": "EC2",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/nikita/repos/st-data-platform/./"
+          ]
+        }
+      ]
+    }
+  ],
+  "wsl_connections": [
+    {
+      "distro_name": "Ubuntu",
+      "user": null,
+      "projects": [
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/.worktrees/st-data-platform/feature-aggregate-projections"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/.worktrees/st-data-platform/feature-emsys-data"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/.worktrees/strategy-builder/feature-better-feature-id-display/./"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/.worktrees/strategy-builder/feature-compare-features/./"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/st-data-platform/./"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/strategy-builder"
+          ]
+        },
+        {
+          "paths": [
+            "/home/nikitaivanov/projects/strategy-builder-api/./"
+          ]
+        }
+      ]
+    }
+  ],
   "disable_ai": true,
   "vim_mode": true,
   "which_key": {
     "enabled": true,
     "delay_ms": 100,
   },
-  "title_bar": {"show_sign_in": false},
+  "title_bar": {"show_sign_in": false, "show": "never"},
   "scrollbar": { "show": "never" },
   "search": {"search_on_type": false},
   "status_bar": {
@@ -54,12 +110,10 @@
   },
   "ui_font_size": 14.0,
   "buffer_font_size": 15.0,
-  "agent_ui_font_size": 15.0,
-  "agent_buffer_font_size": 15.0,
   "theme": {
     "mode": "system",
     "light": "Gruvbox Light",
-    "dark": "Gruvbox Dark",
+    "dark": "Kanagawa Wave - No Italics",
   },
   "debugger": {
     "dock": "bottom",

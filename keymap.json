@@ -43,7 +43,8 @@
     {
         "context": "Editor && (vim_mode == normal || vim_mode == visual) && !VimWaiting && !menu",
         "bindings": {
-            "g u ": "vim::ConvertToUpperCase",
+            "g U": "vim::ConvertToUpperCase",
+            "g u": "vim::ConvertToLowerCase",
             "space f r": "tab_switcher::Toggle",
             "space ,": "tab_switcher::Toggle",
             "space o f": "workspace::Open",
