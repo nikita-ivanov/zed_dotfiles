@@ -6,7 +6,7 @@
     "enabled": true,
     "delay_ms": 100,
   },
-  "title_bar": {"show_sign_in": false, "show": "never"},
+  "title_bar": {"show_sign_in": false, "show": "hide_in_full_screen"},
   "scrollbar": { "show": "never" },
   "search": {"search_on_type": false},
   "status_bar": {
@@ -67,6 +67,10 @@
     "timeout": 5000,
   },
   "inlay_hints": { "enabled": false, "show_value_hints": false },
+  "command_aliases": {
+    // emulate helix close buffer on :bc
+    "bc": "pane::CloseActiveItem",
+   },
   "languages": {
     "Python": {
       "formatter": [
